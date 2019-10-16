@@ -31,9 +31,9 @@ longTerm token:
 ```
 {
   "id": "user-id-1",
-  "createdAt": 1571256246
+  "createdAt": 1571256246000
   "providers": [
-    { "name": "facebook", "loginAt": 1571256246 }
+    { "name": "facebook", "loginAt": 1571256246000 }
   ]
 }
 ```
@@ -46,9 +46,9 @@ longTerm token (createdAt changed):
 ```
 {
   "id": "user-id-1",
-  "createdAt": 1571256417
+  "createdAt": 1571256417000
   "providers": [
-    { "name": "facebook", "loginAt": 1571256246 }
+    { "name": "facebook", "loginAt": 1571256246000 }
   ]
 }
 ```
@@ -61,10 +61,10 @@ longTerm token (createdAt changed, and ldap added to providers):
 ```
 {
   "id": "user-id-1",
-  "createdAt": 1571256561
+  "createdAt": 1571256561000
   "providers": [
-    { "name": "facebook", "loginAt": 1571256246 },
-    { "name": "ldap", "loginAt": 1571256561 }
+    { "name": "facebook", "loginAt": 1571256246000 },
+    { "name": "ldap", "loginAt": 1571256561000 }
   ]
 }
 ```
@@ -82,10 +82,10 @@ longTerm token:
 ```
 {
   "id": "user-id-1",
-  "createdAt": 1571256561
+  "createdAt": 1571256561000
   "providers": [
-    { "name": "ldap", "loginAt": 1571256246 },
-    { "name": "google", "loginAt": 1571256561 }
+    { "name": "ldap", "loginAt": 1571256246000 },
+    { "name": "google", "loginAt": 1571256561000 }
   ]
 }
 ```
@@ -98,9 +98,9 @@ longTerm token (createdAt changed, ldap removed from providers):
 ```
 {
   "id": "user-id-1",
-  "createdAt": 1571259846
+  "createdAt": 1571259846000
   "providers": [
-    { "name": "google", "loginAt": 1571256561 }
+    { "name": "google", "loginAt": 1571256561000 }
   ]
 }
 ```
